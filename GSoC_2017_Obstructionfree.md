@@ -1,7 +1,8 @@
 I finished the main part of initialization work in this paper.
-The next main step is to implement 
-1.Layer decomposition-solving Eq.10 using IRLS and 
-2.Motion fields updating -solving Eq.14 using IRLS
+
+The next main step is to implement:
+1. Layer decomposition-solving Eq.10 using IRLS and 
+2. Motion fields updating -solving Eq.14 using IRLS
 
 Remaining work needs to be done is
 1. To fix the Matrix data type in initial decomposition
