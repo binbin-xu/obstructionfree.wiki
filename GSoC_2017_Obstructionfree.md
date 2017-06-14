@@ -5,7 +5,7 @@ The next main step is to implement:
 2. Motion fields updating -solving Eq.14 using IRLS
 
 Remaining work needs to be done is
-1. To fix the Matrix data type in initial decomposition
+~~1. To fix the Matrix data type in initial decomposition||
 2. To fix image warping in the case of "outlier" correspondence in the borders
 3. To switch image warping from direct alignments to iterative warpings
 
